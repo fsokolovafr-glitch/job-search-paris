@@ -1,0 +1,140 @@
+{
+  "date": "2026-11-29",
+  "checked_at": "2026-11-29T18:27:26.096228+00:00",
+  "new": [],
+  "closed": [],
+  "reopened": [],
+  "unknown": [
+    {
+      "url": "https://www.linkedin.com/jobs/view/4444592744/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "c0fe384a62080fbc213b066f166f74995d98d374c7f53d5de1910e6735b4bb76",
+      "company": "Nabla",
+      "title": "Product Marketing Manager",
+      "priority": true
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4451517903/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "aaa4e042b6bfc8d6260e0aa54cfd8949464e81dd1dabf7f0b94f18db355ecd0a",
+      "company": "Verkada",
+      "title": "Field Marketing Manager, France",
+      "priority": true
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4467648017/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "1f6a87a1fa52ef200cd099ab49c90a1efcd6605ecd074f62f1c59c2030fac1ce",
+      "company": "Ledger",
+      "title": "CRM Lifecycle Specialist",
+      "priority": true
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4470989456/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "c0881ad4c714840536fdc670e5c0005b93cf028352cc4fca2c4aaf77be37daca",
+      "company": "Base360.ai (The Flex)",
+      "title": "Founding Growth Marketer",
+      "priority": true
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4461735120/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "9f358fa36835088ea9d4d24bacd9215aecf05c04fbb2dc735354072c98c6c7c0",
+      "company": "Joko",
+      "title": "CRM & Lifecycle Manager",
+      "priority": true
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://payhawk.com/careers/4827563101/global-demand-generation-manager",
+      "reason": "outside_allowed_job_pages"
+    },
+    {
+      "url": "https://jobgether.com/offer/69d45ef4aba5fafceefedbcb-senior-growth-marketing",
+      "reason": "outside_allowed_job_pages"
+    },
+    {
+      "url": "https://job.lumapps.com/jobs/7685015-country-marketing-manager-field-demand-gen-manager-france",
+      "reason": "outside_allowed_job_pages"
+    },
+    {
+      "url": "https://careers.doctolib.com/jobs/field-marketing-manager-x-f-m-7675471003/",
+      "reason": "outside_allowed_job_pages"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/mistral.ai",
+      "reason": "outside_allowed_job_pages"
+    }
+  ],
+  "observations": [
+    {
+      "url": "https://www.linkedin.com/jobs/view/4444592744/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "c0fe384a62080fbc213b066f166f74995d98d374c7f53d5de1910e6735b4bb76"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4451517903/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "aaa4e042b6bfc8d6260e0aa54cfd8949464e81dd1dabf7f0b94f18db355ecd0a"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4467648017/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "1f6a87a1fa52ef200cd099ab49c90a1efcd6605ecd074f62f1c59c2030fac1ce"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4470989456/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "c0881ad4c714840536fdc670e5c0005b93cf028352cc4fca2c4aaf77be37daca"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/4461735120/",
+      "status": "UNKNOWN",
+      "reason": "missing_or_ambiguous_matching_JobPosting",
+      "checked_at": "2026-11-29T18:27:26.096228+00:00",
+      "content_sha256": "9f358fa36835088ea9d4d24bacd9215aecf05c04fbb2dc735354072c98c6c7c0"
+    }
+  ],
+  "sources": [
+    "https://www.linkedin.com/jobs/view/4444592744/",
+    "https://www.linkedin.com/jobs/view/4451517903/",
+    "https://www.linkedin.com/jobs/view/4461735120/",
+    "https://www.linkedin.com/jobs/view/4467648017/",
+    "https://www.linkedin.com/jobs/view/4470989456/"
+  ],
+  "pages_checked": 5,
+  "live_jobs": 0,
+  "platforms": [
+    "linkedin",
+    "indeed",
+    "welcome_to_the_jungle"
+  ],
+  "search_queries": [],
+  "query_count": 0,
+  "discovery_status": "missing_api_key",
+  "new_jobs_found": 0,
+  "jobs_closed": 0,
+  "status": "partial",
+  "mode": "live",
+  "report_file": "reports/2026-11-29T182726.096228_0000-live.md"
+}
