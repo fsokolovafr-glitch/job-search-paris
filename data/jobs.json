@@ -88,14 +88,14 @@
     "found_date": "",
     "platform": "linkedin",
     "priority_company": true,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "last_check_status": "UNKNOWN",
     "evidence": {
       "url": "https://www.linkedin.com/jobs/view/4444592744/",
       "status": "UNKNOWN",
       "reason": "missing_or_ambiguous_matching_JobPosting",
-      "checked_at": "2026-12-04T07:03:38.336316+00:00",
-      "content_sha256": "79f3d846d78dfe1eae38a4d1be5bfeb43a00abbf8df2d55fa7f5bf0645ef78a8"
+      "checked_at": "2026-12-05T18:35:32.394323+00:00",
+      "content_sha256": "8321c11ba990d559b483581f53ee8376db5bcd121724efeab986bcfd4747bb21"
     }
   },
   {
@@ -220,14 +220,14 @@
     "found_date": "",
     "platform": "linkedin",
     "priority_company": true,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "last_check_status": "UNKNOWN",
     "evidence": {
       "url": "https://www.linkedin.com/jobs/view/4451517903/",
       "status": "UNKNOWN",
       "reason": "missing_or_ambiguous_matching_JobPosting",
-      "checked_at": "2026-12-04T07:03:38.336316+00:00",
-      "content_sha256": "add0b170b70058299a58aa223ba4c1b3c5b09db03568bee5f797afd12d1f06c8"
+      "checked_at": "2026-12-05T18:35:32.394323+00:00",
+      "content_sha256": "343c27e15a4f97c4305fc6d771fa5724e575ca0000a2fc99d4c31b5ce56e7de6"
     }
   },
   {
@@ -341,14 +341,14 @@
     "found_date": "",
     "platform": "linkedin",
     "priority_company": true,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "last_check_status": "UNKNOWN",
     "evidence": {
       "url": "https://www.linkedin.com/jobs/view/4467648017/",
       "status": "UNKNOWN",
       "reason": "missing_or_ambiguous_matching_JobPosting",
-      "checked_at": "2026-12-04T07:03:38.336316+00:00",
-      "content_sha256": "c6f9391068944298d593487f7a5152364d2b8189b41f4a75ac4271d6d0ac954e"
+      "checked_at": "2026-12-05T18:35:32.394323+00:00",
+      "content_sha256": "f2c1f6e204d36cb9450dd39396806fe0001c75f8899c421ab35411064aec412f"
     }
   },
   {
@@ -363,13 +363,13 @@
     "found_date": "",
     "platform": "linkedin",
     "priority_company": true,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "last_check_status": "UNKNOWN",
     "evidence": {
       "url": "https://www.linkedin.com/jobs/view/4470989456/",
       "status": "UNKNOWN",
       "reason": "HTTP 429",
-      "checked_at": "2026-12-04T07:03:38.336316+00:00",
+      "checked_at": "2026-12-05T18:35:32.394323+00:00",
       "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   },
@@ -517,14 +517,14 @@
     "found_date": "",
     "platform": "linkedin",
     "priority_company": true,
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-05",
     "last_check_status": "UNKNOWN",
     "evidence": {
       "url": "https://www.linkedin.com/jobs/view/4461735120/",
       "status": "UNKNOWN",
       "reason": "missing_or_ambiguous_matching_JobPosting",
-      "checked_at": "2026-12-04T07:03:38.336316+00:00",
-      "content_sha256": "b64e0ab7df5ba2689fa3152591a15c3ad6b3ff31f1607fb5bd27a72476d58d54"
+      "checked_at": "2026-12-05T18:35:32.394323+00:00",
+      "content_sha256": "5b39d1eec87bb4c9324f4a2eabe62f2dd02a3710b192ab2e4023bb8f9b1cf6f7"
     }
   },
   {
